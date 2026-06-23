@@ -1,4 +1,5 @@
 # GitPractice
+Conflict testing
 practice git 
 
 
