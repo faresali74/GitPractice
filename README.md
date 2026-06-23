@@ -1,2 +1,2 @@
 # GitPractice
-practice git 
+Conflict testing
